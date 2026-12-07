@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak - Kontak Top-up</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <img src="img/logo.png" alt="logo" width="100" height="100">
+        <nav>
+            <a href="index.html">Beranda</a>
+            <a href="kontak.html">Kontak</a>
+            <a href="produk.html">Produk</a>
+        </nav>
+    </header>
+    <main>
+        <h1>Kontak Top-up</h1>
+        <p>Hubungi kami jika Anda memiliki pertanyaan atau masukan tentang layanan top-up game kami.</p>
+        <ul>
+            <li><a href="#">Opsi Kontak</a></li>
+            <li><a href="#">Tanya Jawab</a></li>
+            <li><a href="#">Masalah dan Solusi</a></li>
+        </ul>
+
+          <section id="kontak">
+            <h2>Alamat</h2>
+            <p>Jl. Rawamangun Muka Raya No.11, RT.11/RW.14, Rawamangun, Kec. Pulo Gadung, Kota Jakarta Timur, Daerah Khusus Ibukota Jakarta 13220</p>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d26683.768038141745!2d106.86551779590303!3d-6.18880443095273!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f4ed14403213%3A0x2412a91a0f6a01c8!2sUniversitas%20Negeri%20Jakarta!5e0!3m2!1sid!2sid!4v1796286902602!5m2!1sid!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </section>
+
+        <section id="formulir">
+            <h2>formulir</h2>
+            <form action="submit_form.php" method="post">
+                <label for="nama">Nama:</label>
+                <input type="text" id="nama" name="nama" required><br><br>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required><br><br>
+
+                <label for="pesan">Pesan:</label><br>
+                <textarea id="pesan" name="pesan" rows="4" cols="50" required></textarea><br><br>
+
+                <input type="submit" value="Kirim">
+            </form>
+
+            <p>
+                <fieldset>
+                <legend>Masalah Produk</legend>
+                <input type="radio" id="masalah1" name="masalah" value="masalah1">
+                <label for="masalah1">Produk tidak tersedia</label><br>
+                <input type="radio" id="masalah2" name="masalah" value="masalah2">
+                <label for="masalah2">Harga tidak sesuai</label><br>
+                <input type="radio" id="masalah3" name="masalah" value="masalah3">
+                <label for="masalah3">Kualitas produk tidak memuaskan</label><br>
+                </fieldset>
+            </p>
+
+            <p>
+                <fieldset>
+                <legend>Jenis Aduan</legend>
+                <input type="radio" id="aduan1" name="aduan" value="aduan1">
+                <label for="aduan1">Pengaduan Produk</label><br>
+                <input type="radio" id="aduan2" name="aduan" value="aduan2">
+                <label for="aduan2">Pengaduan Layanan</label><br>
+                <input type="radio" id="aduan3" name="aduan" value="aduan3">
+                <label for="aduan3">Pengaduan Lainnya</label><br>
+                </fieldset>
+            </p>
+
+            <p>
+                <label for="prioritas">prioritas aduan:</label>
+                <select id="prioritas" name="prioritas">
+                    <option value="rendah">Rendah</option>
+                    <option value="sedang">Sedang</option>
+                    <option value="tinggi">Tinggi</option>
+                </select>
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Forum Top-up. All rights reserved.</p>
+        <p><a href="https://www.instagram.com/surya.sama/">Follow us on Instagram</a></p>
+    </footer>
+</body>
+</html>
